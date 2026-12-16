@@ -1,0 +1,154 @@
+@font-face {
+    font-family: "Inter";
+    src: url(./assets/fonts/inter/inter-variable.ttf);
+    font-weight: 400;
+}
+
+:root{
+    --White: hsl(0, 0%, 100%);
+    --Blue-200: hsl(224, 100%, 95%);
+    --Blue-400: hsl(220, 100%, 64%);
+    --Blue-600: hsl(228, 100%, 60%);
+    --Blue-700: hsl(228, 99%, 58%);
+    --Black: hsl(0, 0%, 0%);
+}
+body{
+    background-color: var(--Blue-700);
+    color: var(--Blue-200);
+    font-family: "Inter", sans-serif;
+}
+li{
+    font-size: 15px;
+}
+li::marker{
+    font-size: 30px;
+}
+
+header{
+    display: flex;
+    flex-direction: row;
+   justify-content: space-between;
+    margin-left: 40px;
+}
+.ret{
+    position: relative;
+    margin-top: 20px;
+    z-index: 1000;
+}
+#Menu-btn{
+    display: none;
+}
+.burger{
+    width: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    cursor: pointer;
+}
+.burger span{
+    height: 3px;
+    background: var(--White);
+    display: block;
+    gap: 10px;
+}
+.menu{
+   display: none;
+   position: absolute;
+   top: 100%;
+   right: 0;
+   flex-direction: column;
+   min-width: 180px;
+   background: var(--Blue-700);
+   z-index: 1000;
+   padding-left: 50px;
+   padding-bottom: 300px;
+}
+.menu a{
+    color: var(--White);
+    text-decoration: none;
+    margin-top: 7px;
+    &:active{
+        text-decoration: underline;
+    }
+}
+#Menu-btn:checked~.menu{
+    display: flex;
+    flex-direction: column;
+}
+
+main{
+    display: grid;
+    grid-template-columns: 2fr 2fr;
+    border-top: 1px solid var(--Blue-200);
+    border-bottom: 1px solid var(--Blue-200);
+    height: 81.5vh;
+    width: 100%;
+    background-color: #1e4fd8;
+}
+#tab1{
+    cursor: pointer;
+    padding-top: 150px;
+    padding-left: 60px;
+    border-right: 1px solid var(--Blue-200);
+    &:active{
+        background-color: var(--Blue-400);
+    }
+}
+#tab1 h1{
+    font-size: 40px;
+}
+#tab1 p{
+    font-size: 17px;
+    color: var(--Blue-200);
+}
+#tab2{
+    display: flex;
+    flex-direction:row;
+    gap: 0px;
+    width: 100%;
+}
+.element1{
+    border-right: 1px solid var(--Blue-200);
+}
+.elemen1t{
+    display: flex;
+    flex-direction: row;
+    gap: 250px;
+    margin-bottom: 100px;
+}
+.element1-a{
+    border-bottom: 1px solid var(--Blue-200);
+    width: 350px;
+    height: 250px;
+}
+.element1-a, .ordinaire{
+    cursor: pointer;
+    padding-left: 10px;
+    font-weight: 200;
+    font-size: 14px;
+    &:active{
+        background-color: var(--Blue-400);
+    }
+}
+.ordinaire{
+    padding-bottom: 10px;
+}
+
+.p1{
+    font-size: 17px;
+    font-weight: 600;
+}
+footer{
+    display: flex;
+    flex-direction: row;
+    gap: 700px;
+    padding-left: 70px;
+    font-size: 14px;
+}
+.attribution { 
+    font-size: 11px; 
+    text-align: center; 
+}
+.attribution a { 
+    color: hsl(228, 45%, 44%); 
+}
